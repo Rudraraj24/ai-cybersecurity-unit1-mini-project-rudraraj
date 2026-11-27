@@ -51,7 +51,7 @@ Identical to four decimal places, and all four agree with the rule
 **This is not a tie and not a bug — it is the ceiling of the data**, and
 `src/diagnose_identical_scores.py` proves it with three experiments:
 
-1. **Threshold sweep.** Each model emits only 17–25 distinct probabilities
+1. **Threshold sweep.** Each model emits only 17–42 distinct probabilities
    across 25,219 test rows. No threshold separates them.
 2. **Remove the dominating feature** (TCP-only subset). Every model returns
    recall 1.0000 and FN 0 — they predict "malicious" for all 14,597 TCP flows,
